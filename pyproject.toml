@@ -1,0 +1,26 @@
+[project]
+name = "focuspy"
+version = "0.2.0"
+description = "A distraction-free Pomodoro focus timer"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Krishnadas Thengil" }]
+license = { text = "MIT" }
+
+dependencies = []
+
+[project.scripts]
+focuspy = "focuspy.main:main"
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-data]
+focuspy = [
+    "assets/*.png",
+    "assets/*.ico",
+    "ABOUT.md",
+    "USERGUIDE.md",
+    "LICENSE.md",
+]
